@@ -14,7 +14,7 @@ Software Developer focused on designing and building scalable web applications, 
 
 ###
 
-<img align="right" height="150" src="https://camo.githubusercontent.com/d217dd67179dcce5b6d7106baaf7d13d7fc092db04ec5c6e1eeadc870b9aba8b/68747470733a2f2f6d656469612e67697068792e636f6d2f6d656469612f76312e59326c6b505463354d4749334e6a4578637a5630617a67354d6d4a6965575532616d64704e326c6f5a475179627a49794d4468684e475271626a5a7564544e314f54457a62695a6c634431324d56396e61575a7a58334e6c59584a6a61435a6a6444316e2f4135794f514a3358337930587964343736532f67697068792e676966" alt="coding gif" />
+<img align="right" height="150" src="./assets/coding.gif" alt="coding gif" />
 
 ###
 
@@ -56,7 +56,7 @@ Software Developer focused on designing and building scalable web applications, 
 
 <div align="left">
   <a href="mailto:devluis.cavalcanti@gmail.com" target="_blank">
-    <img src="https://camo.githubusercontent.com/cba507d8cb5ffac3da1300d2c4e6d13e43554eb4054a417229d0cfb278868e96/68747470733a2f2f696d672e736869656c64732e696f2f7374617469632f76313f6d6573736167653d476d61696c266c6f676f3d676d61696c266c6162656c3d26636f6c6f723d443134383336266c6f676f436f6c6f723d7768697465266c6162656c436f6c6f723d267374796c653d666f722d7468652d6261646765" height="35" alt="gmail logo" />
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" height="35" alt="gmail logo" />
   </a>
   
   <a href="https://www.linkedin.com/in/luis-henrique-cavalcanti-de-campos-431013109/?originalSubdomain=br" target="_blank">
